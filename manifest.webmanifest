@@ -1,14 +1,14 @@
 {
-  "name": "Painel Elsner Store + Canela de Ferro",
+  "name": "Controle Geral de Caixa · Canela de Ferro + Elsner Store",
   "short_name": "Painel",
-  "description": "Controle de caixa, vendas e catálogo sempre atualizados",
+  "description": "Painel de controle de caixa, vendas e catálogo de camisas",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
-  "background_color": "#0b0709",
-  "theme_color": "#0b0709",
+  "orientation": "portrait",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
   "icons": [
     {
       "src": "icon-192.png",
@@ -21,6 +21,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
     },
     {
       "src": "icon-maskable-512.png",
